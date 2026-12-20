@@ -120,6 +120,22 @@ body {
   text-transform: uppercase;
 }
 
+.profile-links {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.profile-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.profile-links a:hover {
+  color: #a8c0ee;
+  text-decoration: underline;
+}
+
 .skills {
   display: flex;
   flex-direction: column;
